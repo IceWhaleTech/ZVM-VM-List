@@ -247,12 +247,12 @@
         "icon": "linuxmint",
         "family": "Linux",
         "hash": "",
-        "id": "linux-linuxmint-22.3-cinnamon",
+        "id": "linux-linuxmint-27-cinnamon",
         "os": "Linux Mint",
         "releaseDate": 210227,
-        "size": 3091660800,
-        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
-        "version": "22.3"
+        "size": 3322363904,
+        "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso",
+        "version": "27"
     },
     {
         "arch": "amd64",

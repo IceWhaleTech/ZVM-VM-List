@@ -260,12 +260,12 @@
         "icon": "archlinux",
         "family": "Linux",
         "hash": "",
-        "id": "linux-archlinux-26.12",
+        "id": "linux-archlinux-27.01",
         "os": "Arch Linux",
-        "releaseDate": 261201,
-        "size": 1333084160,
-        "url": "https://geo.mirror.pkgbuild.com/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso",
-        "version": "26.12"
+        "releaseDate": 270101,
+        "size": 1285193728,
+        "url": "https://geo.mirror.pkgbuild.com/iso/2027.01.01/archlinux-2027.01.01-x86_64.iso",
+        "version": "27.01"
     },
     {
         "arch": "amd64",
